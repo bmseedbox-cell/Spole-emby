@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+.idea/
+local.properties
+**/build/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+*.apk
+signing.properties
+.spole-signing/
+.artifacts/
+__pycache__/
